@@ -288,4 +288,4 @@ EpicSpawner is designed to deliver a modern, stable and feature-rich spawner man
 
 ---
 
-Developed with ❤️ by **JorgeDev Studios**
+Developed with ❤️ by **Jorge123987**
